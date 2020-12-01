@@ -1,3 +1,4 @@
+
 ### 1. Hosting on Heroku (12/01/2020)
 ### 2. New account creation, login, and guest/demo login (12/03/2020, 2 days)
 * Users can sign up, sign in, log out
@@ -15,13 +16,11 @@
 ### 6. Profile for each user (12/10/2020, 2 days)
 * Each user has a profile page
 * Users can view each others profile pages if they are on the same team
-### 7. Calendar 
+### 7. Production readme (12/11/2020, 0.5 days)
+### 8. Calendar (bonus)
 * this is a bonus feature
 * this is an alternative view to the task list. It allows you to view the tasks on a calendar
-### 8. Comments on tasks
+### 9. Comments on tasks (bonus)
 * This allows for the team members to comment on tasks
-### 9. Production readme (12/11/2020, 0.5 days)
 
 
-
-Inspired by [Bluebird MVP list wiki](https://github.com/appacademy/bluebird/wiki/mvp-list)
