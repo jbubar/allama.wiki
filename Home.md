@@ -1,3 +1,3 @@
 Allama.com is a clone of Asana.com, a project management software.
 
-- [MVP list]()
+- [MVP list](https://github.com/jbubar/allama/wiki/MVP-list)
