@@ -8,13 +8,13 @@
 * Users can view a list projects that they are on
 * Logged in users can edit existing projects
 ### 4. Tasks (12/07/2020, 2 days)
-Logged in users can add tasks to a project
-The tasks are 
+* Logged in users can add tasks to a project
+* The tasks are visible in a list format on the project page
 ### 5. Teams (12/09/2020, 2 days)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
+* Users have a Teams page(12/09/2020, 2 days)
 ### 6. Profile for each user
-Users can search for other users through text to see that user's profile
+* Each user has a profile page
+* Users can view each others profile pages if they are on the same team
 ### 7. Calendar
 ### 8. Comments on tasks
 ### 9. Production readme
