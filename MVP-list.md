@@ -7,17 +7,21 @@
 * Logged in users can create or join projects
 * Users can view a list projects that they are on
 * Logged in users can edit existing projects
-### 4. Tasks (12/07/2020, 2 days)
+### 4. Tasks (12/06/2020, 1 days)
 * Logged in users can add tasks to a project
 * The tasks are visible in a list format on the project page
-### 5. Teams (12/09/2020, 2 days)
-* Users have a Teams page(12/09/2020, 2 days)
-### 6. Profile for each user
+### 5. Teams (12/08/2020, 2 days)
+* Users have a Teams page
+### 6. Profile for each user (12/10/2020, 2 days)
 * Each user has a profile page
 * Users can view each others profile pages if they are on the same team
-### 7. Calendar
+### 7. Calendar 
+* this is a bonus feature
+* this is an alternative view to the task list. It allows you to view the tasks on a calendar
 ### 8. Comments on tasks
-### 9. Production readme
+* This allows for the team members to comment on tasks
+### 9. Production readme (12/11/2020, 0.5 days)
+
 
 
 Inspired by [Bluebird MVP list wiki](https://github.com/appacademy/bluebird/wiki/mvp-list)
