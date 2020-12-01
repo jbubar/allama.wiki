@@ -1,4 +1,3 @@
 
-***
-wiki pages
-[Home]()   [MVP list]()
+wiki pages|::|
+[Home]() |::| [MVP list]()
