@@ -1,2 +1,1 @@
-::::
-[Home](https://github.com/jbubar/allama/wiki) :::: [MVP list](https://github.com/jbubar/allama/wiki/MVP-list) ::::
+Inspired by [Bluebird wiki](https://github.com/appacademy/bluebird/wiki)
