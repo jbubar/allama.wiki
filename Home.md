@@ -1,3 +1,3 @@
-Welcome to the allama wiki!
+Allama.com is a clone of Asana.com, a project management software.
 
- This will be the home of all my design documents
+- [MVP list]()
