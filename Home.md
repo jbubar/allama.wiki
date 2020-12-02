@@ -1,9 +1,17 @@
-## Welcome to Allama.com!
 
-Allama.com is a clone of Asana.com. It is a project management software! Happy you are here to check it out!
+## Welcome to [allama.com]()!
+
+[Allama.com]() is a clone of [asana.com](https://asana.com). It is a project management application! Happy you are here to check it out!
 This is my first full stack project. I will be using React, and Ruby on Rails.
+
+
+[live link]()
+
+***_note... Live links to the site are not up yet_
 
 ### Design Docs
 - [MVP list](https://github.com/jbubar/allama/wiki/MVP-list)
 - [Schema](https://github.com/jbubar/allama/wiki/Schema)
 - [Sample State](https://github.com/jbubar/allama/wiki/Sample-State)
+- [Frontend routes and components](https://github.com/jbubar/allama/wiki/Sample-State)
+- [Backend routes](https://github.com/jbubar/allama/wiki/Backend-routes)
