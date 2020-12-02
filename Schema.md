@@ -33,7 +33,7 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
-## `section`
+## `sections`
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
 | `id`         |  integer  | not null, primary key          |
@@ -53,12 +53,15 @@
 |---------------|:---------:|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
 | `body`        |   text    | not null                       |
+| `section_id`  |  integer  | not null, indexed, foreign key |
 | `assignee_id` |  integer  | indexed, foreign key           |
 | `due_date`    |   date    |                                |
 | `status`      |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
+* `section_id` references `sections`
 * `assignee_id` references `users`
+* index on `section_id`
 * index on `assignee_id`
 
 ## `task_collaborators`
