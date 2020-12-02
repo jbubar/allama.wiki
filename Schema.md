@@ -33,6 +33,71 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
+## `section`
+| column name  | data type | details                        |
+|--------------|:---------:|--------------------------------|
+| `id`         |  integer  | not null, primary key          |
+| `body`       |   string  | not null                       |
+| `author_id`  |  integer  | not null, indexed, foreign key |
+| `project_id` |  integer  | not null, indexed, foreign key |
+| `created_at` |  datetime | not null                       |
+| `updated at` |  datetime | not null                       |
+
+* `author_id` references `users`
+* `project_id` references `projects`
+* index on `author_id`
+* index on `project_id`
+
+## `tasks`
+| column name   | data type | details                        |
+|---------------|:---------:|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `author_id`   |  integer  | not null, indexed, foreign key |
+| `assignee_id` |  integer  | not null, indexed, foreign key |
+| `due_date`    |   date    |                                |
+| `priority`    |   string  |                                |
+| `due_date`    |   date    |                                |
+| `status`      |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* `follower_id` references `users`
+* `followed_id` references `users`
+
+## `task_collaborators`
+| column name       | data type | details                        |
+|-------------------|:---------:|--------------------------------|
+| `id`              |  integer  | not null, primary key          |
+| `collaborator_id` |  integer  | not null, indexed, foreign key |
+| `task_id`         |  integer  | not null, indexed, foreign key |
+| `created_at`      |  datetime | not null                       |
+| `updated_at`      |  datetime | not null                       |
+
+* `collaborator_id` references `users`
+* `task_id` references `tasks`
+* index on `[:task_id, :collaborator_id], unique: true`
+
+## `fields`
+| column name  | data type | details                        |
+|--------------|:---------:|--------------------------------|
+| `id`         |  integer  | not null, primary key          |
+| `project_id` |  integer  | not null, indexed, foreign key |
+| `title`      |  text     | not null                       |
+| `description`|  text     |                                |
+| `created_at` |  datetime | not null                       |
+| `updated_at` |  datetime | not null                       |
+
+## `tags`
+| column name  | data type | details                        |
+|--------------|:---------:|--------------------------------|
+| `id`         |  integer  | not null, primary key          |
+| `field_id`   |  integer  | not null, indexed, foreign key |
+| `body`       |  text     | not null                       |
+| `color`      |  text     |                                |
+| `created_at` |  datetime | not null                       |
+| `updated_at` |  datetime | not null                       |
+
+
+
 ## `favorites`
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
@@ -46,29 +111,3 @@
 * `project_id` references `projects`
 * index on `user_id`
 * index on `project_id`
-
-## `section`
-| column name  | data type | details                        |
-|--------------|:---------:|--------------------------------|
-| `id`         |  integer  | not null, primary key          |
-| `body`       |   string  | not null                       |
-| `author_id`  |  integer  | not null, indexed, foreign key |
-| `project_id` |  integer  | not null, indexed, foreign key |
-| `created_at` |  datetime | not null                       |
-| `updated at` |  datetime | not null                       |
-
-* `author_id` references `users`
-* `project_id` references `projects`
-* index on `[:project_id, :user_id], unique: true`
-
-## `tasks`
-| column name   | data type | details                        |
-|---------------|:---------:|--------------------------------|
-| `id`          |  integer  | not null, primary key          |
-| `follower_id` |  integer  | not null, indexed, foreign key |
-| `followed_id` |  integer  | not null, indexed, foreign key |
-| `created_at`  |  datetime | not null                       |
-| `updated_at`  |  datetime | not null                       |
-* `follower_id` references `users`
-* `followed_id` references `users`
-* index on `[:follower_id, :followed_id], unique: true`
