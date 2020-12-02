@@ -52,16 +52,13 @@
 | column name   | data type | details                        |
 |---------------|:---------:|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
-| `author_id`   |  integer  | not null, indexed, foreign key |
-| `assignee_id` |  integer  | not null, indexed, foreign key |
-| `due_date`    |   date    |                                |
-| `priority`    |   string  |                                |
+| `body`        |   text    | not null                       |
+| `assignee_id` |  integer  | indexed, foreign key           |
 | `due_date`    |   date    |                                |
 | `status`      |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `follower_id` references `users`
-* `followed_id` references `users`
+* `assignee_id` references `users`
 
 ## `task_collaborators`
 | column name       | data type | details                        |
@@ -109,5 +106,4 @@
 
 * `user_id` references `users`
 * `project_id` references `projects`
-* index on `user_id`
-* index on `project_id`
+* index on `[:project_id, :user_id], unique: true`
