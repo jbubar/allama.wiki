@@ -59,6 +59,7 @@
 | `updated_at`  |  datetime | not null                       |
 
 * `assignee_id` references `users`
+* index on `assignee_id`
 
 ## `task_collaborators`
 | column name       | data type | details                        |
@@ -83,6 +84,9 @@
 | `created_at` |  datetime | not null                       |
 | `updated_at` |  datetime | not null                       |
 
+* `project_id` references `projects`
+* index on `project_id`
+
 ## `tags`
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
@@ -93,7 +97,8 @@
 | `created_at` |  datetime | not null                       |
 | `updated_at` |  datetime | not null                       |
 
-
+* `field_id` references `fields`
+* index on `field_id`
 
 ## `favorites`
 | column name  | data type | details                        |
