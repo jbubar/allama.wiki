@@ -13,5 +13,5 @@ This is my first full stack project. I will be using React, and Ruby on Rails.
 - [MVP list](https://github.com/jbubar/allama/wiki/MVP-list)
 - [Schema](https://github.com/jbubar/allama/wiki/Schema)
 - [Sample State](https://github.com/jbubar/allama/wiki/Sample-State)
-- [Frontend routes and components](https://github.com/jbubar/allama/wiki/Sample-State)
+- [Frontend routes and components](https://github.com/jbubar/allama/wiki/Frontend-routes-and-components)
 - [Backend routes](https://github.com/jbubar/allama/wiki/Backend-routes)
