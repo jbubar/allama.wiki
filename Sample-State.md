@@ -1,0 +1,1 @@
+This is a sample of how the state might be in the front end of the app
