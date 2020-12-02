@@ -1,4 +1,4 @@
-
+This is a project management app with teams, projects, collaborators, task management, and more.
 ### 1. Hosting on Heroku (12/01/2020)
 ### 2. New account creation, login, and guest/demo login (12/03/2020, 2 days)
 * Users can sign up, sign in, log out
