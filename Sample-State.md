@@ -1,7 +1,7 @@
 This is a sample of how the state might be in the front end of the app
 
-```json
-const state = {
+```js
+{
   entities: {
     users: {
       1: {
