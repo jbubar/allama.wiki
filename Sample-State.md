@@ -66,63 +66,7 @@ This is a sample of how the state might be in the front end of the app
         sectionId: 6,
       },
     },
-    taskCollaborators: {
-      12: {
-        id: 12,
-        body: "Write an important book on truth",
-        assigneeId: 1,
-        sectionId: 8,
-      },
-      13: {
-        id: 13,
-        body: "Have some quiet time",
-        assigneeId: 2,
-        sectionId: 6,
-      },
-    },
-    fields: {
-      12: {
-        id: 12,
-        body: "Write an important book on truth",
-        assigneeId: 1,
-        sectionId: 8,
-      },
-      13: {
-        id: 13,
-        body: "Have some quiet time",
-        assigneeId: 2,
-        sectionId: 6,
-      },
-    },
-    tags: {
-      12: {
-        id: 12,
-        body: "Write an important book on truth",
-        assigneeId: 1,
-        sectionId: 8,
-      },
-      13: {
-        id: 13,
-        body: "Have some quiet time",
-        assigneeId: 2,
-        sectionId: 6,
-      },
-    },
-    favorites: {
-      12: {
-        id: 12,
-        body: "Write an important book on truth",
-        assigneeId: 1,
-        sectionId: 8,
-      },
-      13: {
-        id: 13,
-        body: "Have some quiet time",
-        assigneeId: 2,
-        sectionId: 6,
-      },
-    },
-  },
+  }
   ui: {
     loading: true / false,
     modal: true / false,
