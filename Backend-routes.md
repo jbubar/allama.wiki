@@ -19,8 +19,6 @@
 * `DELETE /api/projects/:id` - remove a project
 
 
-__more coming soon__
-
 ### `teams`
 * `GET /api/teams/:id/` - returns all of the team's info
 * `POST /api/teams` - creates a team
@@ -33,3 +31,5 @@ __more coming soon__
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - updates a task
 * `DELETE /api/tasks/:id` - remove a task
+
+_more coming soon_
