@@ -78,3 +78,4 @@ This is a sample of how the state might be in the front end of the app
   session: { currentUserId: 25 },
 };
 ```
+_more coming soon_
