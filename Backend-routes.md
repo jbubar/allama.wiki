@@ -18,6 +18,9 @@
 * `PATCH /api/projects/:id` - updates a project
 * `DELETE /api/projects/:id` - remove a project
 
+
+__more coming soon__
+
 ### `teams`
 * `GET /api/teams/:id/` - returns all of the team's info
 * `POST /api/teams` - creates a team
