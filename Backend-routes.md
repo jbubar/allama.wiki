@@ -32,4 +32,4 @@
 * `PATCH /api/tasks/:id` - updates a task
 * `DELETE /api/tasks/:id` - remove a task
 
-_more coming soon_
+..._more coming soon_
