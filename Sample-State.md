@@ -8,34 +8,34 @@ This is a sample of how the state might be in the front end of the app
         id: 1,
         fullName: "Baruch Spinoza",
         email: "baruchspi@truth.com",
-        projectIds: [1, 2],
       },
       2: {
         id: 2,
         fullName: "Martin Buber",
         email: "tinobuber@aol.com",
-        projectIds: [1],
       },
       3: {
         id: 3,
         fullName: "Hannah Arendt",
         email: "HannahA@wat.com",
-        projectIds: [2],
       },
+    },
+    team:{
+        1:{
+            id: 1,
+            name: "thinkers"
     },
     projects: {
       1: {
         id: 1,
         name: "Prove that people are good",
         dueDate: "Wed Dec 02 2021 22:43:20 GMT-0800 (Pacific Standard Time)",
-        userIds: [1, 2],
       },
       2: {
         id: 2,
         username: "Define other",
         description:
           "This project is for the purpose of understanding everything that is not me or you if you call yourself me too",
-        userIds: [1, 3],
       },
     },
     sections: {
