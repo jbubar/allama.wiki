@@ -8,9 +8,11 @@ This is a project management app with teams, projects, collaborators, task manag
 * Logged in users can create or join projects
 * Users can view a list projects that they are on
 * Logged in users can edit existing projects
+* Users can delete projects
 ### 4. Tasks (12/06/2020, 1 days)
 * Logged in users can add tasks to a project
 * The tasks are visible in a list format on the project page
+* Users can delete tasks
 ### 5. Teams (12/08/2020, 2 days)
 * Users have a Teams page
 ### 6. Profile for each user (12/10/2020, 2 days)
