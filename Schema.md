@@ -7,14 +7,26 @@
 | `id`              |  integer  | not null, primary key     |
 | `full_name`       |   string  | not null, indexed         |
 | `email`           |   string  | not null, indexed, unique |
+| `team_id`         |   string  | not null, indexed, unique |
 | `password_digest` |   string  | not null                  |
 | `session_token`   |   string  | not null, indexed, unique |
 | `created_at`      |  datetime | not null                  |
 | `updated_at`      |  datetime | not null                  |
 
-* index on `username, unique: true`
 * index on `email, unique: true`
+* index on `team_id, unique: true`
+* index on `full_name`
 * index on `session_token, unique: true`
+
+## `team`
+| column name       | data type | details                   |
+|-------------------|:---------:|---------------------------|
+| `id`              |  integer  | not null, primary key     |
+| `name`            |   string  | not null, indexed, unique |
+| `created_at`      |  datetime | not null                  |
+| `updated_at`      |  datetime | not null                  |
+
+* index on `name, unique: true`
 
 ## `projects`
 | column name  | data type | details                        |
@@ -24,11 +36,14 @@
 | `description`|   text    |                                |
 | `due_date`   |   date    |                                |
 | `owner_id`   |  integer  | not null, indexed, foreign key |
+| `team_id`    |   string  | not null, indexed, foreign key |
 | `created_at` |  datetime | not null                       |
 | `updated_at` |  datetime | not null                       |
 
 * `owner_id` references `users`
+* `team_id` references `users`
 * index on `owner_id`
+* index on `team_id`
 
 ## `project_users`
 | column name       | data type | details                        |
