@@ -6,7 +6,7 @@
   * `SessionForm`
 
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
 
 * `/home/:userId`
   * `TaskIndex`
