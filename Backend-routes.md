@@ -5,7 +5,7 @@
 ## API Endpoints
 ### `users`
 * `GET /api/team/:id/users` - returns users on a team information
-* `GET /api/users/:id - returns a single user's info
+* `GET /api/users/:id` - returns a single user's info
 * `POST /api/users` - sign up
 
 ### `session`
