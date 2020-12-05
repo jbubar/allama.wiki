@@ -8,7 +8,7 @@
 * `/signup`
   * `SignupForm`
 
-* `/home/:userId`
+* `/home`
   * `TaskIndex`
     * `TaskIndexItem`
   * `ProjectIndex`
