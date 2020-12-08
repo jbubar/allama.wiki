@@ -14,7 +14,7 @@
 | `updated_at`      |  datetime | not null                  |
 
 * index on `email, unique: true`
-* index on `team_id, unique: true`
+* index on `team_id`
 * index on `full_name`
 * index on `session_token, unique: true`
 
