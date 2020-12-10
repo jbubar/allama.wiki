@@ -1,11 +1,11 @@
 
-## Welcome to [allama.com]()!
+## Welcome to [allama.com](https://allama.herokuapp.com/)!
 
-[Allama.com]() is a clone of [asana.com](https://asana.com). It is a project management application! Happy you are here to check it out!
+[allama.com](https://allama.herokuapp.com/) is a clone of [asana.com](https://asana.com). It is a project management application! Happy you are here to check it out!
 This is my first full stack project. I will be using React, and Ruby on Rails.
 
 
-[live link]()
+[live link](https://allama.herokuapp.com/)
 
 ***_note... Live links to the site are not up yet_
 
